@@ -29,7 +29,7 @@ jobs:
           printf '%s\n' "$COMMIT_SIGNING_KEY" > "$key_file"
           date -u +%FT%TZ > LAST_BUILD
           git config user.name "llmsnitch"
-          git config user.email "316745865+llmsnitch@users.noreply.github.com"
+          git config user.email "github@llmsnitch.co"
           git config gpg.format ssh
           git config user.signingkey "$key_file"
           git commit -q -S -am "build $(cat LAST_BUILD)"
