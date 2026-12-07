@@ -6,8 +6,8 @@ every day by GitHub Actions. No servers, no API.
 
 ## The file
 
-- `https://github.com/llmsnitch/bulletin/releases/download/bulletin/pypi.json.gz`
-- `https://github.com/llmsnitch/bulletin/releases/download/bulletin/pypi.json.gz.sha256`
+- `https://github.com/llmsnitch/llmsnitch-bulletin/releases/download/bulletin/pypi.json.gz`
+- `https://github.com/llmsnitch/llmsnitch-bulletin/releases/download/bulletin/pypi.json.gz.sha256`
 
 Fetch with `curl -fsSL -o pypi.json.gz <url>` (the URL 302s to GitHub's CDN).
 Verify with `shasum -a 256 -c pypi.json.gz.sha256`. The release tag `bulletin`
